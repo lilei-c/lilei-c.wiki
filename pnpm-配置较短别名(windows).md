@@ -1,0 +1,1 @@
+echo alias p=pnpm >> ~/.bash_profile
