@@ -10,7 +10,7 @@
 1.查看 c:/user/user/.ssh 文件夹下有无 id_rsa , id_rsa.pub 这两个文件
 
 2.如果没有使用以下命令创建
-    ssh-keygen -o
+   ssh-keygen -t ed25519 -C "xxx@qq.com"
 
 3.打开 github 网站, 找到 settings -> new ssh key, 添加 id_rsa.pub 文件的内容
 
